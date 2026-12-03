@@ -39,7 +39,7 @@ jobs:
 
       # 3. Setup GitHub Pages configuration
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       # 4. Install dependencies & build project
       - name: Install dependencies
