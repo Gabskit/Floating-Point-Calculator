@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "@iconify/json": "^2.2.511",
+    "@iconify/json": "^2.2.563",
     "@iconify/tailwind4": "^1.2.3",
     "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.3",
